@@ -2,7 +2,23 @@
 
 Trabalho da disciplina de Controle Digital (Engenharia de Controle e Automação, UFMG): modelagem e projeto de controladores digitais para uma planta de neutralização de pH, organizado por capítulos da apostila da disciplina.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/ph-dark.svg">
+  <img src="docs/images/ph-light.svg" width="560" alt="Curva de titulação de pH cruzando o ponto neutro">
+</picture>
+
+O pH quase não muda e, perto do ponto neutro, salta de uma vez. É isso que torna a planta difícil de controlar. Curva ilustrativa.
+
 **Status:** projeto acadêmico concluído, mantido como arquivo. Não há desenvolvimento ativo.
+
+## Resultados do capítulo 2
+
+<p>
+  <img src="docs/images/capitulo2-resposta.png" width="49%" alt="pH ao longo do tempo depois de um degrau na vazão de base, do notebook do capítulo 2">
+  <img src="docs/images/capitulo2-modelos.png" width="49%" alt="Resposta da planta comparada com modelos simulados, do notebook do capítulo 2">
+</p>
+
+Gráficos gerados pelo [capitulo2.ipynb](capitulo2.ipynb): a resposta do pH a um degrau na vazão de base, aos 10 minutos, e a comparação com os modelos.
 
 ## Conteúdo
 
